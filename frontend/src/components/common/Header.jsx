@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import {
   FiChevronDown,
   FiMenu,
@@ -10,6 +10,7 @@ import {
   FiX,
 } from "react-icons/fi";
 import { navbarItems } from "./Helper";
+import HeaderSearch from "./HeaderSearch";
 import { useCart } from "./useCart";
 import useAuth from "./useAuth";
 
@@ -17,7 +18,7 @@ const desktopLink = "inline-flex min-h-14 items-center gap-1.5 whitespace-nowrap
 
 const Header = () => {
   const { itemCount } = useCart();
-  const navigate = useNavigate();
+  const { key: locationKey } = useLocation();
   const { user, isLoading: isAuthLoading } = useAuth();
   const [desktopMenu, setDesktopMenu] = useState(null);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
@@ -30,13 +31,6 @@ const Header = () => {
     setMobileNavOpen(false);
     setMobileMenu(null);
     mobileNavButton.current?.focus();
-  };
-
-  const submitSearch = (event) => {
-    event.preventDefault();
-    const search = String(new FormData(event.currentTarget).get("search") ?? "").trim();
-    setMobileSearchOpen(false);
-    navigate(search ? `/shop?q=${encodeURIComponent(search)}` : "/shop");
   };
 
   return (
@@ -69,22 +63,7 @@ const Header = () => {
             </Link>
           </div>
 
-          <form
-            className="flex h-[46px] w-full min-w-0 max-w-[772px] flex-[1_1_600px] items-center gap-3 rounded-full border border-[#d5d5d5] px-[19px] text-[#999] transition-[border-color,box-shadow] duration-200 focus-within:border-[#ffad12] focus-within:shadow-[0_0_0_3px_rgb(255_173_18_/_12%)] max-[640px]:hidden"
-            role="search"
-            onSubmit={submitSearch}
-          >
-            <button type="submit" aria-label="Submit search" className="grid shrink-0 place-items-center">
-              <FiSearch className="h-[21px] w-[21px] stroke-[1.5]" aria-hidden="true" />
-            </button>
-            <input
-              className="w-full min-w-0 bg-transparent text-base text-[#323232] outline-none placeholder:text-[#999]"
-              type="search"
-              name="search"
-              placeholder="Search here..."
-              aria-label="Search products"
-            />
-          </form>
+          <HeaderSearch key={locationKey} />
 
           <button
             type="button"
@@ -199,23 +178,11 @@ const Header = () => {
               )}
             </div>
             {mobileSearchOpen && (
-              <form
-                role="search"
-                onSubmit={submitSearch}
-                className="fixed inset-x-3 top-[64px] z-50 flex h-11 items-center gap-2 rounded-lg border border-[#ddd] bg-white px-3 text-[#777] shadow-lg min-[641px]:hidden"
-              >
-                <button type="submit" aria-label="Submit search" className="grid shrink-0 place-items-center">
-                  <FiSearch className="size-5" aria-hidden="true" />
-                </button>
-                <input
-                  autoFocus
-                  type="search"
-                  name="search"
-                  placeholder="Search products..."
-                  aria-label="Search products"
-                  className="h-full min-w-0 flex-1 bg-transparent text-sm text-[#323232] outline-none placeholder:text-[#999]"
-                />
-              </form>
+              <HeaderSearch
+                key={locationKey}
+                mobile
+                onDismiss={() => setMobileSearchOpen(false)}
+              />
             )}
           </div>
         </div>

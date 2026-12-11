@@ -4,41 +4,10 @@ import { useSearchParams } from "react-router-dom"
 import ProductCard from "../common/ProductCard"
 import Dropdown from "../common/Dropdown"
 import { useCatalog } from "../common/catalogContext"
+import { getSearchableProduct, matchesProductSearch } from "../common/catalogSearch"
 import { shopCategories } from "../common/Helper"
 
 const PAGE_SIZE = 12
-
-const getBrand = (product) => {
-  if (product.brand) return product.brand
-  const name = product.name.toLowerCase()
-
-  if (name.includes("monge")) return "Monge"
-  if (name.includes("simba")) return "Simba"
-  if (name.includes("le chat")) return "Le Chat"
-  if (name.includes("purina")) return "Purina"
-  return "PetCare"
-}
-
-const getShopCategory = (product) => {
-  if (product.category === "Pet Toy") return "Pet Toys"
-  if (
-    product.category === "Dry Food" &&
-    (product.brand === "Monge" || product.name.toLowerCase().includes("monge"))
-  ) {
-    return "Dog Food"
-  }
-  return product.category
-}
-
-const getFlavour = (product) => {
-  const name = product.name.toLowerCase()
-  const flavours = ["chicken", "beef", "rice", "salmon", "turkey", "fish"]
-  const matchedFlavour = flavours.find((flavour) => name.includes(flavour))
-
-  return matchedFlavour
-    ? matchedFlavour.charAt(0).toUpperCase() + matchedFlavour.slice(1)
-    : "Other"
-}
 
 const toSlug = (value) => value.toLowerCase().replaceAll(" ", "-")
 
@@ -83,13 +52,7 @@ const Shop = () => {
   const [page, setPage] = useState(1)
 
   const products = useMemo(
-    () =>
-      productCatalog.map((product) => ({
-        ...product,
-        shopCategory: getShopCategory(product),
-        shopBrand: getBrand(product),
-        flavour: getFlavour(product),
-      })),
+    () => productCatalog.map(getSearchableProduct),
     [productCatalog],
   )
 
@@ -172,11 +135,7 @@ const Shop = () => {
   const filteredProducts = useMemo(() => {
     const normalizedSearch = search.trim().toLowerCase()
     const filtered = products.filter((product) => {
-      const matchesSearch =
-        !normalizedSearch ||
-        `${product.name} ${product.shopCategory} ${product.shopBrand} ${product.flavour}`
-          .toLowerCase()
-          .includes(normalizedSearch)
+      const matchesSearch = matchesProductSearch(product, normalizedSearch)
       const matchesCategory =
         selectedCategories.length === 0 ||
         selectedCategories.some((category) => matchesShopCategory(product, category))
