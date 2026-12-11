@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" fill="none">
+  <ellipse cx="92" cy="204" rx="56" ry="7" fill="#222" fill-opacity=".08"/>
+  <path d="m43 28 93-3 10 16-4 132c-1 10-10 15-22 17l-62 1c-12-2-19-8-19-18L35 42l8-14Z" fill="#F6C928"/>
+  <path d="m43 28 93-3 10 16-109 1-1 131c0 10 7 16 19 18l-7-119-10-28 8-19Z" fill="#EBAF18"/>
+  <path d="m43 28 93-3 10 16-109 1 8-14Z" fill="#FCE071"/>
+  <path d="M75 48c7-8 22-9 30-1 4 4 4 9 2 14H71c-3-5-1-10 4-13Z" fill="#393939"/>
+  <text x="90" y="58" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="700" text-anchor="middle">GOOD</text>
+  <text x="89" y="91" fill="#252525" font-family="Arial,sans-serif" font-size="14" font-weight="800" text-anchor="middle">HIP &amp; JOINT</text>
+  <rect x="57" y="97" width="68" height="4" rx="2" fill="#E8492F"/>
+  <text x="91" y="107" fill="#fff" font-family="Arial,sans-serif" font-size="5" font-weight="700" text-anchor="middle">Small Bites Recipe</text>
+  <path d="M57 121h68v29H57z" fill="#E7B51D"/>
+  <path d="M68 127c7-7 14-7 21 0v14H68v-14Zm27 0c7-7 14-7 21 0v14H95v-14Z" fill="#393939"/>
+  <text x="91" y="166" fill="#393939" font-family="Arial,sans-serif" font-size="7" font-weight="700" text-anchor="middle">NOURISH • SUPPORT</text>
+  <path d="M42 43h10v13H42z" fill="#E53935"/>
+  <path d="m42 56 10-6v10H42z" fill="#C62828"/>
+</svg>

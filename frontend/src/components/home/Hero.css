@@ -1,0 +1,60 @@
+.hero-carousel .swiper-pagination {
+  --hero-bullet-width: 28px;
+  --hero-bullet-height: 32px;
+  --hero-dot-size: 12px;
+
+  bottom: 5px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  transform: translateX(-50%);
+}
+
+.hero-carousel .swiper-pagination-bullet {
+  display: grid;
+  width: var(--hero-bullet-width);
+  height: var(--hero-bullet-height);
+  margin: 0;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  opacity: 1;
+}
+
+.hero-carousel .swiper-pagination-bullet::before {
+  width: var(--hero-dot-size);
+  height: var(--hero-dot-size);
+  border-radius: 50%;
+  background: rgb(255 255 255 / 50%);
+  content: "";
+}
+
+.hero-carousel .swiper-pagination-bullet-active::before {
+  background: #fff;
+}
+
+.hero-carousel .swiper-pagination-bullet:focus-visible {
+  outline: 2px solid #0866c2;
+  outline-offset: -3px;
+}
+
+@media (min-width: 48rem) {
+  .hero-carousel .swiper-pagination {
+    --hero-bullet-width: max(26px, 1.8vw);
+    --hero-bullet-height: max(26px, 1.65vw);
+    --hero-dot-size: clamp(10px, 0.95vw, 36px);
+
+    bottom: max(0px, calc(4.2% - var(--hero-bullet-height) / 2));
+  }
+
+  /* The full-width artwork already shows both dots in these positions. */
+  .hero-carousel:has(.swiper-slide:first-child.swiper-slide-active) .swiper-pagination-bullet::before {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-carousel .swiper-wrapper {
+    transition-duration: 0ms !important;
+  }
+}

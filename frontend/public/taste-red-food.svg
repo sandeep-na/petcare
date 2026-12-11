@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" fill="none">
+  <ellipse cx="91" cy="204" rx="58" ry="7" fill="#222" fill-opacity=".08"/>
+  <path d="m38 39 104-2 2 131c0 11-9 18-21 21l-65-1c-13-3-20-10-20-21V39Z" fill="#D91F2B"/>
+  <path d="m38 39 12 5 1 140c-8-4-13-9-13-17V39Z" fill="#B81324"/>
+  <path d="M38 39c23 4 77 5 104-2v14c-29 7-77 6-104 0V39Z" fill="#EE3340"/>
+  <path d="m70 58 7-8 8 4 7-7 8 6 8-3 6 8-2 14H71l-1-14Z" fill="#F5F1E7"/>
+  <text x="90" y="62" fill="#333" font-family="Arial,sans-serif" font-size="5" font-weight="700" text-anchor="middle">MUTT &amp; CHOPS</text>
+  <text x="90" y="95" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="800" text-anchor="middle">MEAL MIXERS</text>
+  <rect x="53" y="101" width="75" height="4" rx="2" fill="#F4C833"/>
+  <text x="90" y="114" fill="#fff" font-family="Arial,sans-serif" font-size="6" font-weight="700" text-anchor="middle">CHICKEN RECIPE</text>
+  <circle cx="91" cy="143" r="20" fill="#F3C944"/>
+  <path d="M78 144c7-15 20-16 27 0-5 12-21 13-27 0Z" fill="#8C4B2B"/>
+  <path d="M81 138c7 3 14 3 21 0m-20 11c7-3 14-3 21 0" stroke="#E8A76B" stroke-width="2"/>
+  <text x="90" y="178" fill="#fff" font-family="Arial,sans-serif" font-size="7" font-weight="700" text-anchor="middle">NUTRITIOUS TOPPER</text>
+  <path d="M39 45h12v13H39z" fill="#fff"/>
+  <path d="m42 55 3-6 3 6h-6Z" fill="#D91F2B"/>
+</svg>

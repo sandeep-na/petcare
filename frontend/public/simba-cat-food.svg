@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" fill="none">
+  <ellipse cx="91" cy="204" rx="44" ry="6" fill="#222" fill-opacity=".08"/>
+  <path d="m59 37 63-2 7 15-5 132c-1 12-11 18-34 18-22 0-33-6-34-18L53 50l6-13Z" fill="#D99442"/>
+  <path d="m59 37 63-2 7 15-71 2 1-15Z" fill="#EDB45B"/>
+  <path d="M58 50h69v12H58z" fill="#F2E6CF"/>
+  <text x="92" y="59" fill="#493728" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">SIMBA</text>
+  <text x="92" y="82" fill="#fff" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">ADULT</text>
+  <path d="m76 99 5-17 13 10 12-10 5 18-2 24H76l-1-25Z" fill="#E8C8A4"/>
+  <path d="m78 98-3-12 13 7m22 5 3-12-13 7" fill="#C59468"/>
+  <circle cx="85" cy="105" r="2" fill="#333"/>
+  <circle cx="101" cy="105" r="2" fill="#333"/>
+  <path d="m90 112 4 3 4-3" stroke="#735449" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M68 137h48v24H68z" fill="#F4E8D6"/>
+  <text x="92" y="148" fill="#684626" font-family="Arial,sans-serif" font-size="7" font-weight="700" text-anchor="middle">CHICKEN</text>
+  <text x="92" y="157" fill="#684626" font-family="Arial,sans-serif" font-size="6" text-anchor="middle">COMPLETE FOOD</text>
+</svg>

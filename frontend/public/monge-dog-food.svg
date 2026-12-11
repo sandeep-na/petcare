@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" fill="none">
+  <ellipse cx="91" cy="204" rx="55" ry="7" fill="#222" fill-opacity=".08"/>
+  <path d="m48 28 83 2 7 16-5 136c0 11-11 17-43 18-31-1-42-7-42-18L43 46l5-18Z" fill="#F4F4EF"/>
+  <path d="m48 28 83 2 7 16-95 1 5-19Z" fill="#E2E9E8"/>
+  <path d="M45 47h92v13H45z" fill="#D92735"/>
+  <text x="91" y="56" fill="#fff" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">MONGE</text>
+  <text x="91" y="78" fill="#285A86" font-family="Arial,sans-serif" font-size="7" font-weight="700" text-anchor="middle">NATURAL SUPERPREMIUM</text>
+  <path d="M67 91c9-13 22-15 31-3l11 30H62l5-27Z" fill="#D6B38D"/>
+  <path d="m68 92-8-13 18 8m25 5 11-13-3 22" fill="#C79D76"/>
+  <circle cx="78" cy="100" r="2" fill="#333"/>
+  <circle cx="96" cy="100" r="2" fill="#333"/>
+  <ellipse cx="87" cy="108" rx="5" ry="3" fill="#5B4641"/>
+  <path d="M57 131h68v27H57z" fill="#EAF2F1"/>
+  <text x="91" y="143" fill="#245579" font-family="Arial,sans-serif" font-size="8" font-weight="700" text-anchor="middle">CHICKEN</text>
+  <text x="91" y="153" fill="#666" font-family="Arial,sans-serif" font-size="6" text-anchor="middle">ADULT DOG FOOD</text>
+  <path d="M47 48h10v13H47z" fill="#C92733"/>
+</svg>
